@@ -14,7 +14,7 @@ import { PageHeader, Panel, QueryState } from '../../../shared/components/common
 import { getEquipmentLabel } from '../../../shared/constants/bookingStatus'
 import styles from '../styles/Booking.module.css'
 
-const BOOKING_TIME_STEP = 30
+const BOOKING_TIME_STEP = 10
 
 type BookableTimeRange = {
   earliest: number
@@ -289,7 +289,7 @@ export function BookingPage() {
                         <TimePicker
                           style={{ width: '100%' }}
                           format="HH:mm"
-                          minuteStep={30}
+                          minuteStep={10}
                           value={field.value ? dayjs(`2000-01-01T${field.value}`) : null}
                           onChange={(v) => {
                             const time = v?.format('HH:mm') || ''
